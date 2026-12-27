@@ -50,6 +50,12 @@ Plataforma integral para la gestión interna y venta online de Floristería Laba
 
 ---
 
+### [Infraestructura personal de IA](https://pablotome8.github.io/personal-ai-infrastructure/) · *Infraestructura*
+
+Desde el ordenador y el móvil coordino varios asistentes de desarrollo con **T3 Code** y recibo avisos de **Hermes**. La guía explica cómo montar un servidor privado, retomar un proyecto con otro asistente y recuperar un archivo de una copia cifrada.
+
+`Debian` · `T3 Code` · `Hermes` · `Docker` · `Restic` — [Ver proyecto y guía →](https://pablotome8.github.io/personal-ai-infrastructure/) · [Ver repositorio →](https://github.com/pablotome8/personal-ai-infrastructure)
+
 ### [Airport SQL — Análisis de Aviación](https://github.com/pablotome8/proyecto4-SQL-airport-pabloTomeManzano) · *Análisis SQL*
 
 Exploración analítica y consultas relacionales sobre una base de datos de aviación comercial y reservas de vuelos. Consultas con `INNER JOIN`, filtrado de reservas de alto valor, métricas por aeronave y cálculo temporal de retrasos con `INTERVAL`.
