@@ -28,6 +28,8 @@
   </a>
 </p>
 
+Desarrollo aplicaciones web y trabajo con bases de datos relacionales. Fuera del aula mantengo un servidor privado donde automatizo avisos y compruebo que puedo recuperar mis archivos.
+
 ## Stack técnico
 
 | Área | Tecnologías |
@@ -42,17 +44,17 @@
 
 ## Proyectos destacados
 
-### [Floristería Labajo — Web y Gestión](https://github.com/pablotome8/FloristeriaLaBajo) · **Proyecto real**
+### [Floristería La Bajo — Web y gestión comercial](https://github.com/pablotome8/FloristeriaLaBajo) · *Proyecto intermodular DAW*
 
-Plataforma integral para la gestión interna y venta online de Floristería Labajo: catálogo para clientes conectado con control de pedidos, stock de flor fresca y logística de entregas. Persistencia relacional y reglas de negocio mediante `JDBC` y `SQL` en **Java**, con verificación automatizada en cada commit.
+El catálogo web muestra los productos de la floristería. En una aplicación de consola en **Java** gestiono clientes, existencias y ventas. La aplicación registra la venta y actualiza las existencias en una misma transacción de MySQL.
 
-`Java` · `JDBC` · `SQL` · `GitHub Actions` — [Ver repositorio →](https://github.com/pablotome8/FloristeriaLaBajo)
+`Java` · `JDBC` · `MySQL` · `Maven` · `GitHub Actions` — [Ver catálogo web →](https://pablotome8.github.io/FloristeriaLaBajo/) · [Ver repositorio →](https://github.com/pablotome8/FloristeriaLaBajo)
 
 ---
 
-### [Infraestructura personal de IA](https://pablotome8.github.io/personal-ai-infrastructure/) · *Infraestructura*
+### [Infraestructura personal de IA](https://pablotome8.github.io/personal-ai-infrastructure/) · *Proyecto personal*
 
-Desde el ordenador y el móvil coordino varios asistentes de desarrollo con **T3 Code** y recibo avisos de **Hermes**. La guía explica cómo montar un servidor privado, retomar un proyecto con otro asistente y recuperar un archivo de una copia cifrada.
+Desde el ordenador y el móvil coordino varios asistentes de desarrollo con **T3 Code** y recibo avisos de **Hermes**. En la guía explico por qué separé las alertas del asistente y cómo verifico una restauración con datos de prueba.
 
 `Debian` · `T3 Code` · `Hermes` · `Docker` · `Restic` — [Ver proyecto y guía →](https://pablotome8.github.io/personal-ai-infrastructure/) · [Ver repositorio →](https://github.com/pablotome8/personal-ai-infrastructure)
 
@@ -66,7 +68,7 @@ Exploración analítica y consultas relacionales sobre una base de datos de avia
 
 Aplicación de escritorio en Java para explorar, filtrar y guardar favoritos de la bibliografía completa de Stephen King. Interfaz desacoplada con vistas `FXML`, peticiones asíncronas mediante `HttpClient` y exportación local en `JSON` con `Gson`.
 
-`Java` · `JavaFX` · `REST API` · `Gson` — [Ver repositorio →](https://github.com/pablotome8/HorrorLibray) · [Demo en vídeo →](https://pablotome8.github.io/#projects)
+`Java` · `JavaFX` · `REST API` · `Gson` — [Ver repositorio →](https://github.com/pablotome8/HorrorLibray) · [Demo en vídeo →](https://pablotome8.github.io/#horrorlibrary)
 
 ### [Python Katas — Algoritmia y POO](https://github.com/pablotome8/proyecto3-katas-python-pabloTomeManzano) · *Algoritmia*
 
