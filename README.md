@@ -46,9 +46,9 @@ Desarrollo aplicaciones web y trabajo con bases de datos relacionales. Fuera del
 
 ### [Floristería La Bajo — Web y gestión comercial](https://github.com/pablotome8/FloristeriaLaBajo) · *Proyecto intermodular DAW*
 
-El catálogo web muestra los productos de la floristería. En una aplicación de consola en **Java** gestiono clientes, existencias y ventas. La aplicación registra la venta y actualiza las existencias en una misma transacción de MySQL.
+Desarrollé un catálogo web y una aplicación de consola en **Java** para gestionar clientes, ventas y existencias. Cada venta y su actualización de stock forman una única transacción en MySQL. GitHub Actions ejecuta **9 pruebas unitarias y 5 de integración** con JUnit 5. Las pruebas verifican que un fallo revierte la venta y que solo un comprador puede adquirir la última unidad.
 
-`Java` · `JDBC` · `MySQL` · `Maven` · `GitHub Actions` — [Ver catálogo web →](https://pablotome8.github.io/FloristeriaLaBajo/) · [Ver repositorio →](https://github.com/pablotome8/FloristeriaLaBajo)
+`Java` · `JDBC` · `MySQL` · `Maven` · `JUnit 5` · `GitHub Actions` — [Ver catálogo web →](https://pablotome8.github.io/FloristeriaLaBajo/) · [Ver repositorio →](https://github.com/pablotome8/FloristeriaLaBajo) · [Ver resultados de CI →](https://github.com/pablotome8/FloristeriaLaBajo/actions/workflows/ci.yml)
 
 ---
 
