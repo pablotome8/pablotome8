@@ -1,8 +1,8 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=3" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg?v=3" />
-    <img src="./assets/header-dark.svg?v=3" alt="Pablo Tomé — Desarrollador Full Stack · Backend y Datos" width="640" height="132" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=4" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg?v=4" />
+    <img src="./assets/header-dark.svg?v=4" alt="Pablo Tomé — Desarrollador Full Stack · Backend y Datos" width="640" height="132" />
   </picture>
 </h1>
 
@@ -14,16 +14,16 @@
 <p align="center">
   <a href="https://pablotome8.github.io/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg?v=2" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg?v=2" />
-      <img src="./assets/btn-portfolio-dark.svg?v=2" alt="Portfolio — pablotome8.github.io" width="272" height="64" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg?v=4" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg?v=4" />
+      <img src="./assets/btn-portfolio-dark.svg?v=4" alt="Portfolio — pablotome8.github.io" width="272" height="64" />
     </picture>
   </a>
   <a href="https://www.linkedin.com/in/pablotomemanzano/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg?v=2" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg?v=2" />
-      <img src="./assets/btn-linkedin-dark.svg?v=2" alt="LinkedIn — Pablo Tomé Manzano" width="272" height="64" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg?v=4" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg?v=4" />
+      <img src="./assets/btn-linkedin-dark.svg?v=4" alt="LinkedIn — Pablo Tomé Manzano" width="272" height="64" />
     </picture>
   </a>
 </p>
